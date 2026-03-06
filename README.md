@@ -1,8 +1,8 @@
-Project Overview
+📌Project Overview
 
 Built and evaluated multiple supervised machine learning models to predict heart attack risk using structured clinical data. The project focused on proper handling of class imbalance, rigorous model evaluation using ROC-AUC, and systematic hyperparameter tuning.
 
-Approach
+🧠Approach
 
 Performed stratified train–test split before any resampling to prevent data leakage.
 
@@ -12,19 +12,19 @@ Evaluated models using cross-validated ROC-AUC rather than accuracy.
 
 Compared baseline and tuned versions of:
 
-Decision Tree
+🌲Decision Tree
 
-Random Forest
+🌳Random Forest
 
-XGBoost
+✖️XGBoost
 
-LightGBM
+💡LightGBM
 
-CatBoost
+🐈CatBoost
 
 Hyperparameter tuning was conducted using GridSearchCV with scoring='roc_auc'.
 
-Results
+📈Results
 Before Tuning
 Model	      Train Acc     Test Acc     AUC
 Decision Tree	1.00	      0.55	    0.49
@@ -45,7 +45,7 @@ CatBoost        0.64          0.64      0.51
 
 Tuned XGBoost achieved the highest ROC-AUC (0.63) and demonstrated strong generalization with balanced train and test performance.
 
-Key Takeaways
+🎯Key Takeaways
 
 Accuracy alone is misleading for imbalanced medical datasets.
 
