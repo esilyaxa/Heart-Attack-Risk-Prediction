@@ -18,22 +18,30 @@ Random Forest
 
 XGBoost
 
+LightGBM
+
+CatBoost
+
 Hyperparameter tuning was conducted using GridSearchCV with scoring='roc_auc'.
 
 Results
 Before Tuning
-Model	Train Acc	Test Acc	AUC
-Decision Tree	1.00	0.55	0.49
-Random Forest	1.00	0.64	0.49
-XGBoost	0.91	0.60	0.51
+Model	      Train Acc     Test Acc     AUC
+Decision Tree	1.00	      0.55	    0.49
+Random Forest	1.00	      0.64	    0.49
+XGBoost	        0.91	      0.60	    0.51
+LightGBM        0.83          0.62      0.51
+CatBoost        0.82          0.64      0.50
 
 Tree-based models showed severe overfitting and near-random discrimination performance (AUC ≈ 0.5).
 
 After Tuning
-Model	Train Acc	Test Acc	AUC
-Decision Tree	0.73	0.57	0.51
-Random Forest	0.74	0.62	0.49
-XGBoost	0.64	0.64	0.63
+Model	      Train Acc     Test Acc     AUC
+Decision Tree	0.73	      0.57	    0.51
+Random Forest	0.74	      0.62	    0.49
+XGBoost	        0.64	      0.64	    0.63
+LightGBM        0.99          0.61      0.52
+CatBoost        0.64          0.64      0.51
 
 Tuned XGBoost achieved the highest ROC-AUC (0.63) and demonstrated strong generalization with balanced train and test performance.
 
